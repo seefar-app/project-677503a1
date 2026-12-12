@@ -1,0 +1,31 @@
+export const Colors = {
+  light: {
+    primary: '#c2410c',
+    primaryAlt: '#ea580c',
+    secondary: '#fde8d7',
+    accent: '#dc2626',
+    background: '#f7f1e8',
+    card: '#ffffff',
+    text: '#1c1917',
+    muted: '#78716c',
+    border: '#e7ddd0',
+    success: '#15803d',
+    warning: '#b45309',
+    error: '#dc2626',
+  },
+  dark: {
+    primary: '#ea580c',
+    primaryAlt: '#fb923c',
+    secondary: '#3a2418',
+    accent: '#f87171',
+    background: '#1a1410',
+    card: '#26201a',
+    text: '#faf5ee',
+    muted: '#a8a29e',
+    border: '#3a322a',
+    success: '#4ade80',
+    warning: '#fbbf24',
+    error: '#f87171',
+  },
+};
+export type Palette = typeof Colors.light;

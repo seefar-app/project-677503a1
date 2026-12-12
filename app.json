@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "Rendez-vous Beauté",
+    "slug": "project-677503a1",
+    "version": "1.0.0",
+    "scheme": "rdvbeaute",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": { "supportsTablet": false },
+    "android": { "package": "com.rdvbeaute.app" },
+    "plugins": ["expo-router"],
+    "experiments": { "typedRoutes": false }
+  }
+}
